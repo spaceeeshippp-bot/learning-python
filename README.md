@@ -1,2 +1,3 @@
 # python-practice-basics
-Python Basic Practice
+Python Basic Practice Programs - Beginner
+Instagram @lunar.python
